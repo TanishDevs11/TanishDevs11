@@ -270,8 +270,8 @@ flowchart LR
 <!-- Snake animation: generated daily by .github/workflows/snake.yml -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanishDevs11/profile-/output/snake-dark.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/TanishDevs11/profile-/output/snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanishDevs11/TanishDevs11/output/snake-dark.svg"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/TanishDevs11/TanishDevs11/output/snake.svg"/>
   </picture>
 </p>
 
