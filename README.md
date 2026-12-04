@@ -267,14 +267,6 @@ flowchart LR
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=TanishDevs11&bg_color=0d1117&color=2EC4B6&line=0b6e4f&point=ffffff&area=true&hide_border=true" width="100%"/>
 </p>
 
-<!-- Snake animation: generated daily by .github/workflows/snake.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanishDevs11/TanishDevs11/output/snake-dark.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/TanishDevs11/TanishDevs11/output/snake.svg"/>
-  </picture>
-</p>
-
 ---
 
 ## 🤝 Open to
